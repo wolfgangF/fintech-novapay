@@ -1,0 +1,78 @@
+/* Identidade Visual e Tokens da Fintech */
+:root {
+  --cor-primaria: #10b981;
+  --cor-primaria-hover: #059669;
+  --cor-superficie: #0f172a;
+  --cor-borda: #1e293b;
+  --fonte-principal: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  font-family: var(--fonte-principal);
+}
+
+/* Padrão de Cards */
+.fintech-card {
+  background-color: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.fintech-card:hover {
+  border-color: #334155;
+}
+
+.hero-balance {
+  background: linear-gradient(135deg, #064e3b 0%, #0f172a 70%);
+  border-color: rgba(16, 185, 129, 0.35);
+}
+
+/* Cartão Virtual com Gradiente */
+.virtual-card {
+  background: linear-gradient(135deg, #059669 0%, #0f766e 50%, #0f172a 100%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+/* Botões e Navegação */
+.btn-primary {
+  background-color: var(--cor-primaria);
+  color: #020617;
+  transition: background-color 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: var(--cor-primaria-hover);
+}
+
+.nav-item.active {
+  background-color: rgba(16, 185, 129, 0.12);
+  color: #34d399;
+  border: 1px solid rgba(16, 185, 129, 0.25);
+}
+
+/* Padrão de Tabelas e Badges */
+.fintech-table tbody tr {
+  transition: background-color 0.15s ease;
+}
+
+.fintech-table tbody tr:hover {
+  background-color: rgba(30, 41, 59, 0.45);
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 0.2rem 0.65rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.badge-success {
+  background-color: rgba(16, 185, 129, 0.15);
+  color: #34d399;
+}
+
+.badge-pending {
+  background-color: rgba(245, 158, 11, 0.15);
+  color: #fbbf24;
+}
